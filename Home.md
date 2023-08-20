@@ -9,4 +9,4 @@ The micro controller is directly connected to the LED-Matrix. It supports the US
 #### The main controller
 This si what this repository does. It manages the LED-Matrix (or multiple). It also is connectewd with the Internet and can fetch data, like the weather and created GIFs out of it. Which get send to the micro contoller. 
 
-To get a full feature overview get to [Features](/Features.md)
+To get a full feature overview get to [Features](Features.md)
