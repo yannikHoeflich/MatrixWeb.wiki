@@ -4,4 +4,4 @@
 - [Features](Features)
 
 ### Getting Started
-1. [Install on Microcontroller](GettingStarted/Microcontroller)
+1. [Install on Microcontroller](Microcontroller)
