@@ -13,6 +13,13 @@
     - [Connection](ConnectionConfig)
     - [Logging](LoggerConfig)
 
+### Screens
+- [Time](TimeScreen)
+- [Weather](WeatherScreen)
+- [Temperature](TemperatureScreen)
+- [Spotify](SpotifyScreen)
+- [Error](ErrorScreen)
+
 ### Development
 - [Getting Started](GettingStartedDev)
 - [Dependency Injection](DependencyInjection)
