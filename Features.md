@@ -22,7 +22,6 @@
 
 ## Planned
 - manage `config.json` in settings
-- Auto select usable weather provider
 - Allow extensions to have settings (e.g. buttons)
 
 ## Planned Changes
