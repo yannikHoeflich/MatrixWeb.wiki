@@ -26,4 +26,3 @@
 - Allow extensions to have settings (e.g. buttons)
 
 ## Planned Changes
-- Extract room humidity and spotify to own extensions
