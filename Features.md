@@ -21,7 +21,7 @@
 ## In work
 
 ## Planned
-- manage `config.json` in settings
+- Add parsing errors for configs (IInitializable & IAsyncInitializable) -> show them on the web page
 - Allow extensions to have settings (e.g. buttons)
 
 ## Planned Changes
