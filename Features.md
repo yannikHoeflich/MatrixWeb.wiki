@@ -22,5 +22,7 @@
 
 ## Planned
 - Allow extensions to have settings (e.g. buttons)
+- Save settings
 
 ## Planned Changes
+- Parse config at startup and put it in a config object
