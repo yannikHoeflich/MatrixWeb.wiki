@@ -12,7 +12,7 @@ name | description | example
 -----|-------------|--------
 integer | a number without decimals places | `100`
 float   | a number with decimal places | `10.5`
-text    | just a text, can be anything | `"100"`
+text    | just a text, can be anything | `"this is a text"`
 Guid    | a [Guid](https://en.wikipedia.org/wiki/Universally_unique_identifier) | `"c02d5c1e-60d2-4d69-bea6-724dac72ab4e"`
 
 ## Application configs
