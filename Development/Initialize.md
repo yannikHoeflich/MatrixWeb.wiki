@@ -8,8 +8,12 @@ Some services have to be initialized, for example the ConfigService. Thats why y
 `IInitializable`:
 ```cs
 public class MyService : IService, IInitializable{
-    public void Init(){
+
+    public ConfigLayout ConfigLayout { get; } = ConfigLayout.Empty;
+
+    public InitResult Init(){
         // your code.
+        return InitResult.Success;
     }
 }
 ```
@@ -17,8 +21,12 @@ public class MyService : IService, IInitializable{
 `IAsyncInitializable`:
 ```cs
 public class MyService : IService, IAsyncInitializable{
-    public async Task InitAsync(){
+
+    public ConfigLayout ConfigLayout { get; } = ConfigLayout.Empty;
+
+    public async Task<InitResult> InitAsync(){
         // your code.
+        return InitResult.Success;
     }
 }
 ```

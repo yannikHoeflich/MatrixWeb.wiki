@@ -18,9 +18,9 @@ public class MyScreen{
 The next step is to implement the interface `IScreenGenerator`:
 ```cs
 public class MyScreen: IScreenGenerator{
-    public string Name { get; }
+    public Text Name { get; }
 
-    public string Description { get; }
+    public Text Description { get; }
 
     public bool RequiresInternet { get; }
 
@@ -36,9 +36,9 @@ public class MyScreen: IScreenGenerator{
 Now set the default values:
 ```cs
 public class MyScreen: IScreenGenerator{
-    public string Name { get; } = "My first screen";
+    public Text Name { get; } = "My first screen";
 
-    public string Description { get; } = "This is my first screen, I developed!";
+    public Text Description { get; } = "This is my first screen, I developed!";
 
     public bool RequiresInternet { get; } = false;
 

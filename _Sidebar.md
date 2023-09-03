@@ -12,6 +12,7 @@
 - Application configurations
     - [Connection](ConnectionConfig)
     - [Logging](LoggerConfig)
+    - [Language](LanguageConfig)
 
 ### Screens
 - [Time](TimeScreen)
@@ -24,5 +25,7 @@
 - [Getting Started](GettingStartedDev)
 - [Dependency Injection](DependencyInjection)
 - [Initialize](Initialize)
+- [Texts](Texts)
 - [Services](ServicesIndex)
     - [ConfigService](ConfigService)
+    - [TextService](TextService)

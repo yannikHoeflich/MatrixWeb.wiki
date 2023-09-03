@@ -7,5 +7,5 @@ Name: `connection``
 Name | Description | Value type | Example
 -----|-------------|------------|---------
 check-frequency | the frequency in that the appliation checks for a connection (in minutes) | float | `1.5`
-timeout | the time after that the check fails with no response (in ms) | ineteger | `500`
+timeout | the time after that the check fails with no response (in ms) | integer | `500`
 host-to-ping | the host, that the connection to is checked. Should be always online, otherwise the connection check will be unreliable | string | `"google.com"`
