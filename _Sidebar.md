@@ -1,5 +1,4 @@
 # Navigation
-### General
 - [Home](Home)
 - [Features](Features)
 
